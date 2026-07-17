@@ -1,18 +1,17 @@
 <template>
-  <div class="fullscreen bg-blue text-white text-center q-pa-md flex flex-center">
+  <div class="fullscreen bg-primary text-white text-center q-pa-md flex flex-center">
     <div>
-      <div style="font-size: 30vh">404</div>
-
-      <div class="text-h2" style="opacity: 0.4">Oops. Nothing here...</div>
+      <q-icon name="mdi-compass-off-outline" size="96px" color="grey-5" />
+      <div class="text-h2 text-weight-bold q-mt-md">404</div>
+      <div class="text-subtitle1 text-grey-5 q-mb-xl">No encontramos esta página</div>
 
       <q-btn
-        class="q-mt-xl"
-        color="white"
-        text-color="blue"
         unelevated
-        to="/"
-        label="Go Home"
         no-caps
+        color="secondary"
+        icon="mdi-home-outline"
+        to="/"
+        label="Volver al inicio"
       />
     </div>
   </div>
